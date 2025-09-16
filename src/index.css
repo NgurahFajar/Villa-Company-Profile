@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --primary: 27 94 32;
+  --primary-foreground: 255 255 255;
+  --secondary: 245 245 244;
+  --secondary-foreground: 12 10 9;
+  --muted: 245 245 244;
+  --muted-foreground: 120 113 108;
+  --accent: 245 245 244;
+  --accent-foreground: 12 10 9;
+  --destructive: 239 68 68;
+  --destructive-foreground: 248 250 252;
+  --border: 231 229 228;
+  --input: 231 229 228;
+  --ring: 27 94 32;
+  --background: 255 255 255;
+  --foreground: 12 10 9;
+  --card: 255 255 255;
+  --card-foreground: 12 10 9;
+  --popover: 255 255 255;
+  --popover-foreground: 12 10 9;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #059669, #10b981, #34d399);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tropical-gradient {
+  background: linear-gradient(135deg, #059669 0%, #10b981 50%, #34d399 100%);
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(5, 150, 105, 0.8) 0%,
+    rgba(16, 185, 129, 0.6) 50%,
+    rgba(52, 211, 153, 0.4) 100%
+  );
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
+.shadow-tropical {
+  box-shadow: 0 20px 25px -5px rgba(5, 150, 105, 0.1), 0 10px 10px -5px rgba(5, 150, 105, 0.04);
+}
+
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+html, body, #root {
+    background: #ffffff !important;
+  }
+  
